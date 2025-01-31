@@ -123,7 +123,7 @@ Before pushing your code to the repository, ensure the following steps are compl
    [Fix] Resolve MongoDB connection issue
    ```
 
-## 5.1 Pull Request Guidelines
+## 6. Pull Request Guidelines
 
 - Include a clear description of changes.
 - Link to relevant issues.
