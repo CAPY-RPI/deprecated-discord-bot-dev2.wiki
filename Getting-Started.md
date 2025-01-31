@@ -1,6 +1,6 @@
 # Getting Started:
 
-## Installing Python:
+## 1. Installing Python:
 Ensure that you have Python 3.12 installed on your system by running the following command:
 ```bash
 python3 --version
@@ -8,14 +8,14 @@ python3 --version
 If Python is not installed, or you need a different version, follow the installation instructions for
 your operating system from the official Python documentation: https://www.python.org/downloads/.
 
-## Project Setup:
+## 2. Project Setup:
 You'll need to clone the repository containing the project. Open your terminal and execute the following command:
 ```bash 
 git clone https://github.com/CApy-RPI/mvp
 ``` 
-## Managing Dependencies
+## 3. Managing Dependencies
 
-### Dependency Management
+### 3.1 Dependency Management
 
 - Use a virtual environment to manage dependencies:
 
@@ -24,7 +24,7 @@ python -m venv venv
 source venv/bin/activate  # On Windows use `venv\Scripts\activate`
 ```
 
-### Installing Requirements
+### 3.2 Installing Requirements
 
 - Use `requirements.txt` for production dependencies and `requirements_dev.txt` for development dependencies:
 
@@ -36,7 +36,7 @@ pip install -r requirements.txt
 pip install -r requirements_dev.txt
 ```
 
-### requirements.txt vs requirements_dev.txt
+### 3.3 requirements.txt vs requirements_dev.txt
 
 - `requirements.txt`: Contains the dependencies required for the application to run in production.
 - `requirements_dev.txt`: Contains additional dependencies required for development, such as testing and linting tools.
