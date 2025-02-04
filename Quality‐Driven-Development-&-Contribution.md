@@ -102,10 +102,13 @@ Before pushing your code to the repository, ensure the following steps are compl
 5.5. **Creating Branch**
 
     - Ensure that you are checked out of the develop branch
+
     - On Linear, select which issue you are working on and do:
+
         - **Command/Ctrl + Shift + "."**
-   
-      This copies the branch name template that you have to use on your created branch
+
+        This copies the branch name template that you have to use on your created branch
+        
         ```plaintext
         feature/cap-[ISSUE_NUM]
         ```
