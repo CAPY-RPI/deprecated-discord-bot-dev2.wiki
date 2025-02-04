@@ -102,23 +102,23 @@ Before pushing your code to the repository, ensure the following steps are compl
 
 5.5. **Creating Branch**
 
-    - Ensure that you are checked out of the develop branch
+   - Ensure that you are checked out of the develop branch
 
-    - On Linear, select which issue you are working on and do
+   - On Linear, select which issue you are working on and do
 
-        - **Command/Ctrl + Shift + "."**
+       - **Command/Ctrl + Shift + "."**
 
-        This copies the branch name template that you have to use on your created branch
+       This copies the branch name template that you have to use on your created branch
         
-        ```plaintext
-        feature/cap-[ISSUE_NUM]
-        ```
+       ```plaintext
+       feature/cap-[ISSUE_NUM]
+       ```
 
-    - Run this command, ensuring that you are using the specified branch name template. Make sure that you append an issue title at the end of the name as well:
+   - Run this command, ensuring that you are using the specified branch name template. Make sure that you append an issue title at the end of the name as well:
 
-        ```bash
-        git checkout -b feature/cap-[ISSUE_NUM]-["Issue Title"]
-        ```
+       ```bash
+       git checkout -b feature/cap-[ISSUE_NUM]-["Issue Title"]
+       ```
 
 5.6. **Pushing to the Repository**
 
