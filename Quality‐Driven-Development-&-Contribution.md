@@ -52,7 +52,7 @@ However, we maintain high standards for students' ability to debug and research 
 
 Before pushing your code to the repository, ensure the following steps are completed:
 
-1. **Code Formatting with Black**
+5.1. **Code Formatting with Black**
 
    - Use **black** to automatically format your code files:
 
@@ -64,7 +64,7 @@ Before pushing your code to the repository, ensure the following steps are compl
    black path/to/your/code/file.py
    ```
 
-2. **Linting with Flake8**
+5.2. **Linting with Flake8**
 
    - Use **flake8** to check for style guide enforcement and code quality issues in your code files:
 
@@ -76,7 +76,7 @@ Before pushing your code to the repository, ensure the following steps are compl
    flake8 path/to/your/code/file.py
    ```
 
-3. **Type Checking with Mypy**
+5.3. **Type Checking with Mypy**
 
    - Use **mypy** for static type checking in your code files:
 
@@ -88,7 +88,7 @@ Before pushing your code to the repository, ensure the following steps are compl
    mypy path/to/your/code/file.py
    ```
 
-4. **Running Tests with Pytest**
+5.4. **Running Tests with Pytest**
 
    - Use **pytest** for running unit tests:
 
@@ -99,7 +99,7 @@ Before pushing your code to the repository, ensure the following steps are compl
    # Run all tests
    pytest
    ```
-5. **Creating Branch**
+5.5. **Creating Branch**
     - Ensure that you are checked out of the develop branch
     - On Linear, select which issue you are working on and do:
         - **Command/Ctrl + Shift + "."**
@@ -113,7 +113,7 @@ Before pushing your code to the repository, ensure the following steps are compl
         git checkout -b feature/cap-[ISSUE_NUM]-["Issue Title"]
         ```
 
-6. **Pushing to the Repository**
+5.6. **Pushing to the Repository**
 
    - Ensure all tests pass and code is properly formatted and linted before pushing:
 
