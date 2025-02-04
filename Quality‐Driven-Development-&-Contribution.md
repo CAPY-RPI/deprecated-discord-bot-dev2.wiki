@@ -99,11 +99,12 @@ Before pushing your code to the repository, ensure the following steps are compl
    # Run all tests
    pytest
    ```
+
 5.5. **Creating Branch**
 
     - Ensure that you are checked out of the develop branch
 
-    - On Linear, select which issue you are working on and do:
+    - On Linear, select which issue you are working on and do
 
         - **Command/Ctrl + Shift + "."**
 
@@ -112,7 +113,9 @@ Before pushing your code to the repository, ensure the following steps are compl
         ```plaintext
         feature/cap-[ISSUE_NUM]
         ```
+
     - Run this command, ensuring that you are using the specified branch name template. Make sure that you append an issue title at the end of the name as well:
+
         ```bash
         git checkout -b feature/cap-[ISSUE_NUM]-["Issue Title"]
         ```
