@@ -8,26 +8,31 @@ Maintain a clear, modular folder layout:
 
 ```plaintext
 capy/
+├── docs/
 ├── src/
-│   ├── capy_backend/  
-│   │   ├── db/                    # Database models and connection utilities
-│   │   ├── mods/                  # Additional modules for extended functionalities
-│   │   ├── res/                   # Static resources like images, JSON files, etc.
-│   │   ├── utils/                 # Utility/helper functions
-│   ├── capy_discord/  
-│   │   ├── cogs/                  # Separate modules for bot commands/features
-│   │   ├── bot.py
-│   ├── config.py                  # Configuration constants
-│   └── main.py                    # Entry point of the bot
+│   ├── capy_app/  
+│   │   ├── backend/  
+│   │   │   ├── db/                    # Database models and connection utilities
+│   │   │   ├── mods/                  # Additional modules for extended functionalities
+│   │   │   ├── res/                   # Static resources like images, JSON files, etc.
+│   │   │   ├── utils/                 # Utility/helper functions
+│   │   ├── frontend/  
+│   │   │   ├── cogs/                  # Separate modules for bot commands/features
+│   │   │   ├── bot.py
+│   │   ├── config.py                  # Configuration constants
+│   │   └── main.py                    # Entry point of the bot
 ├── tests/                         # Unit and integration tests
-│   ├── capy_backend/  
-│   │   ├── db/                    # Database models and connection utilities
-│   │   ├── mods/                  # Additional modules for extended functionalities
-│   │   ├── res/                   # Static resources like images, JSON files, etc.
-│   │   ├── utils/                 # Utility/helper functions
-│   ├── capy_discord/  
-│   │   ├── cogs/                  # Separate modules for bot commands/features
-│   │   ├── bot.py
+│   ├── capy_app/  
+│   │   ├── backend/  
+│   │   │   ├── db/                   
+│   │   │   ├── mods/                 
+│   │   │   ├── res/                 
+│   │   │   ├── utils/                
+│   │   ├── frontend/  
+│   │   │   ├── cogs/                 
+│   │   │   ├── bot.py
+│   │   ├── config.py                  
+│   │   └── main.py                    
 ├── .env                           # Environment variables and secrets
 ├── requirements.txt               # Python dependencies
 ├── requirements_dev.txt           # Development dependencies
@@ -35,6 +40,7 @@ capy/
 ├── test.md                        # Testing script
 └── updater.py                     # Script for updating host
 ```
+
 
 ### 1.2 Code Structure
 
