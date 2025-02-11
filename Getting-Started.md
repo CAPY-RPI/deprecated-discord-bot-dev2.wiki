@@ -11,7 +11,8 @@ your operating system from the official Python documentation: https://www.python
 ## 2. Project Setup:
 You'll need to clone the repository containing the project. Open your terminal and execute the following command:
 ```bash 
-git clone https://github.com/CApy-RPI/mvp
+git clone https://github.com/CApy-RPI/mvp.git
+cd mvp
 ``` 
 ## 3. Managing Dependencies
 
@@ -20,8 +21,11 @@ git clone https://github.com/CApy-RPI/mvp
 - Use a virtual environment to manage dependencies:
 
 ```bash
-python -m venv venv
-source venv/bin/activate  # On Windows use `venv\Scripts\activate`
+python -m venv .venv
+# On Windows
+.venv\Scripts\activate
+# On Unix/MacOS
+source .venv/bin/activate
 ```
 
 ### 3.2 Installing Requirements
@@ -55,4 +59,11 @@ pytest
 flake8
 black
 mypy
+```
+
+## 4. Running the Bot
+
+```bash
+.venv\Scripts\activate
+python src/capy_app/main.py
 ```
