@@ -61,6 +61,10 @@ black
 mypy
 ```
 
+### 3.3 .env
+- Use '.env' file to hold all sensitive access tokens.
+- Ask your project lead for access to these tokens. 
+
 ## 4. Running the Bot
 
 ```bash
