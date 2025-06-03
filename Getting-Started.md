@@ -6,7 +6,7 @@ Ensure that you have Python 3.12 installed on your system by running the followi
 python3 --version
 ```
 If Python is not installed, or you need a different version, follow the installation instructions for
-your operating system from the official Python documentation: https://www.python.org/downloads/.
+your operating system from the official Python documentation: https://www.python.org/downloads/. <br>
 NOTE: We are package locked to python 3.12 so you may encounter issues with newer versions.
 
 ## 2. Project Setup:
