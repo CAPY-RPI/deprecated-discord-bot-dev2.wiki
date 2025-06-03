@@ -1,7 +1,7 @@
 # Getting Started:
 
 ## 1. Installing Python:
-Ensure that you have Python 3.12 or newer installed on your system by running the following command:
+Ensure that you have Python 3.12 installed on your system by running the following command:
 ```bash
 python3 --version
 ```
