@@ -74,4 +74,4 @@ mypy
 python src/capy_app/main.py
 ```
 
-If using the above to run the bot: .env must be in /src
+If using the above to run the bot: .env must be in src/
