@@ -7,6 +7,7 @@ python3 --version
 ```
 If Python is not installed, or you need a different version, follow the installation instructions for
 your operating system from the official Python documentation: https://www.python.org/downloads/.
+NOTE: We are package locked to python 3.12 so you may encounter issues with newer versions.
 
 ## 2. Project Setup:
 You'll need to clone the repository containing the project. Open your terminal and execute the following command:
