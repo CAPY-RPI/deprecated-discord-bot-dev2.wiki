@@ -121,16 +121,17 @@ Before pushing your code to the repository, ensure the following steps are compl
        ```
 
    - Examples of this: 
-```
-feature/cap-123-add-user-auth
-feat/cap-234-search-api
-fix/cap-301-fix-login-redirect
-hotfix/cap-999-prod-crash
-refactor/cap-444-clean-auth-flow
-test/cap-555-add-unit-tests
-docs/cap-777-update-readme
-release/1.2.0
-```
+       ```
+       feature/cap-123-add-user-auth
+       feat/cap-234-search-api
+       fix/cap-301-fix-login-redirect
+       hotfix/cap-999-prod-crash
+       refactor/cap-444-clean-auth-flow
+       test/cap-555-add-unit-tests
+       docs/cap-777-update-readme
+       release/1.2.0
+       ```
+
 
 
 5.6. **Pushing to the Repository**
