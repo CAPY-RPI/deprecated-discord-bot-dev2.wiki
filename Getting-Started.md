@@ -11,8 +11,8 @@ your operating system from the official Python documentation: https://www.python
 ## 2. Project Setup:
 You'll need to clone the repository containing the project. Open your terminal and execute the following command:
 ```bash 
-git clone https://github.com/CApy-RPI/mvp.git
-cd mvp
+git clone https://github.com/CApy-RPI/app.git
+cd app
 ``` 
 ## 3. Managing Dependencies
 
@@ -64,6 +64,8 @@ mypy
 ### 3.4 .env
 - Use '.env' file to hold all sensitive access tokens.
 - Ask your project lead for access to these tokens. 
+- The .env file must be located in the directory from which you run the bot.
+
 
 ## 4. Running the Bot
 
@@ -71,3 +73,5 @@ mypy
 .venv\Scripts\activate
 python src/capy_app/main.py
 ```
+
+If using the above to run the bot: .env must be in /src
