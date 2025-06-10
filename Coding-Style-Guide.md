@@ -56,18 +56,37 @@ capy/
 
 - Use **snake_case** for variables and functions:
 
+- **snake_case**: Naming convention where words are written in lowercase and separated by underscores (_).
+
+
 ```python
+
+# Variable
+user_profile = {}
+
+# Function
 def get_user_profile(user_id: str) -> dict:
-    ...
+  ...
+
 ```
 
 ### 2.2 Classes
 
 - Use **PascalCase** for class names:
 
+- **PascalCase**: Naming convention where all words start with an uppercase letter and no spaces or underscores are used - all words are *joined together*.
+
 ```python
+
 class UserProfile:
     ...
+
+class GetUserProfile:
+    ...
+
+class PascalCaseExample:
+    ...
+
 ```
 
 ### 2.3 Files
