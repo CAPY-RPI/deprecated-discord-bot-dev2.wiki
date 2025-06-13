@@ -93,13 +93,13 @@ If you are on **Windows**, it is strongly recommended to use _Command Prompt (cm
 
 Use the following commands to create and activate the virtual environment:
 ```bash
-#Create the virtual environment
+# Create the virtual environment
 python -m venv .venv
 
-#Activate it on Windows
+# Activate it on Windows
 .venv\Scripts\activate
 
-#Activate it on Unix/MacOS
+# Activate it on Unix/MacOS
 source .venv/bin/activate
 ```
 If you successfully created and activated the virtual environment, you should see ```(.venv)``` at the beginning of your terminal prompt (in VS Code). This indicates that your virtual environment is active and ready to use. <br><br>
