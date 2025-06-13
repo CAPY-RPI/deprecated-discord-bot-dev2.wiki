@@ -8,14 +8,15 @@ It is **highly recommended** that you use Visual Studio Code (VS Code) for this 
 2. Run the installer and follow the setup instructions.
 
 **VS Code Extensions**:
+
+Extensions are small add-ons that enhance VS Code's functionality. Make sure you install the following extensions:
+
 - Better Comments (by Aaron Bond)
 - Python Extension Pack (by Don Jayamanne)
 - Error Lens (by Alexander)
 - GitLens (by GitKraken)
 - Path Intellisense (by Christian Kohler)
 - Black Formatter (by Microsoft)
-
-Extensions are small add-ons that enhance VS Code's functionality. Make sure you install the following extensions:
 
 
 ## 2. Installing Python:
