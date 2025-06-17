@@ -1,6 +1,6 @@
 # Getting Started:
 
-## 1. Installing VS Code:
+## 1. Installing VS Code
 It is **highly recommended** that you use Visual Studio Code (VS Code) for this project. All instructions below will assume that you are using this editor. If you prefer to use a different editor, that is acceptable, but it may be more difficult to get help when getting started.
 
 **To install VS Code:**
@@ -19,7 +19,7 @@ Extensions are small add-ons that enhance VS Code's functionality. Make sure you
 - Black Formatter (by Microsoft)
 
 
-## 2. Installing Python:
+## 2. Installing Python
 Ensure that you have Python 3.12 installed on your system by running the following command:
 ```bash
 python3 --version
@@ -37,7 +37,7 @@ If Python is not installed, or you need a different version, follow the installa
 your operating system from the official Python documentation: https://www.python.org/downloads/. <br>
 **NOTE:** We are package locked to python 3.12 so you may encounter issues with newer versions. It does not matter whether you use Python 3.12.9, 3.12.10, or any other 3.12.x version.
 
-## 3. Project Setup:
+## 3. Project Setup
 ⚠️ **Read through this entire section for project setup before you start applying the instructions in your editor. This is necessary to avoid mistakes!**
 
 You'll need to clone the repository containing the project. 
