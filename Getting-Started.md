@@ -86,7 +86,7 @@ cd other-project
 
 ### 4.1 Dependency Management
 
-In CApy, we will use a **Virtual Environment** - A tool that helps keep Python packages for each project separate. Using a virtual environment helps prevent conflicts when projects require different versions of the same package.
+In CAPY, we will use a **Virtual Environment** - A tool that helps keep Python packages for each project separate. Using a virtual environment helps prevent conflicts when projects require different versions of the same package.
 
 A virtual environment creates a _local folder_ that has its own copy of the Python interpreter and its own place to install packages. This ensures that packages for one project do not affect others.
 
@@ -199,6 +199,45 @@ Thus, by creating your own bot, you can test your code freely and experiment wit
     - Under ```SCOPES```, select ```bot```. 
     - Under ```BOT PERMISSIONS```, select ```Administrator```.
     - Ensure the ```INTEGRATION TYPE``` is ```Guild Install```.
-    - Copy the generated URL and send it to your team lead. They will add your bot to the CApy server.
+    - Copy the generated URL and send it to your team lead. They will add your bot to the CAPY server.
 
 And there you have it! Once your bot is added to the server, you will be able to test your code freely and safely. Happy coding!
+
+## 7. Linear
+
+Linear is a project management app that we will use to organize tasks, track bugs, and manage progress.
+
+Your team lead will be sending you an invitation to our Linear workspace soon, if they haven't already. Access that link and create an account with your RPI email.
+
+### 7.1 Basics of Linear
+We will be using Linear to manage our work by viewing assigned tasks, creating new issues, updating their status, and collaborating with teammates directly within each issue.
+
+To get started, look at the left-hand sidebar and go to ```Your teams``` → ```CAPY DEV```. Click on the ```Issues``` tab. 
+
+You should see a layout similar to the image below.
+
+![Image](https://github.com/user-attachments/assets/8797d996-0e4c-4b72-96be-c1b1b0e7da81)
+
+This tab is where we manage all the tasks we are working on, need to work on, or have worked on for CAPY. They can be individual or collaborative, this is up to you!
+
+For our project, we follow a **flexible** and **self-driven work style**. You are encouraged to work on whatever tasks interest you, as long as you:
+- Stay productive
+- Complete you work on time
+- Contribute meaningfully to the team's progress
+
+This means that you have the freedom to choose issues that interest you, ranging from coding a feature to helping with graphic design. Pich what you are excited about, or think about where you can contribute the most!
+
+That being said, you should keep in mind that you **should be working on something relating to CAPY**. You are here because **you are part of this team** and are committed to this project — not just to skim by or do the bare minimum for a grade.
+
+#### Assigning a Task
+Let's say you have found an issue that you would like to work on in the ```Issues``` tab. If you want to work on it, you will need to **assign it to yourself**.
+
+To do this, hover over the issue you would like to work on and look to the far right — you will see an icon that resembles a person. Click on that icon and a dropdown will appear where you can select your name.
+
+Once assigned, your avatar will appear next to the issue, which lets the rest of the team know that you are working on it.
+
+<img src="https://github.com/user-attachments/assets/51780089-860c-4169-8e8f-9b669ad09f00" width="500px">
+
+If you would like to learn more about the functions of Linear, please navigate to the following link: https://linear.app/docs.
+
+For information about creating a branch with Linear, navigate to the ```Quality-Driven Development & Contribution``` branch of this Wiki.
